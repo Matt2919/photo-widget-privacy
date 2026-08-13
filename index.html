@@ -42,13 +42,13 @@
 <body>
 <main class="wrap">
   <h1>Privacy Policy</h1>
-  <p class="date">Photo Widget Offline · Effective July 13, 2026</p>
+  <p class="date">Photo Widget Offline · Effective August 13, 2026</p>
 
   <div class="summary">
     <strong>The short version:</strong> Photo Widget Offline collects nothing. There is no
-    account, no analytics, no ads, and no tracking. The app makes no network connections, and
-    your photos never leave your device except through your own iCloud backup, which only you
-    control.
+    account, no analytics, no ads, and no tracking. The app contacts no servers of ours —
+    we operate none. Your photos stay on your device unless you choose to back them up to
+    your own iCloud, send them to your own Apple Watch, or share a widget file yourself.
   </div>
 
   <h2>1. Information we collect</h2>
@@ -67,9 +67,10 @@
 
   <h2>3. Photo library access</h2>
   <p>
-    The app asks for access to your photo library for a single purpose: so you can pick which
-    photos to show in your widgets. Selection and all image processing happen entirely on your
-    device. The app does not scan, index, or upload your library.
+    The app never requests access to your photo library, and never receives it. Choosing a
+    photo uses Apple's system photo picker, which runs outside the app: it hands back only the
+    specific images you tap, and the app sees nothing else. It cannot browse, scan, index, or
+    upload your library, because it is never given the library at all.
   </p>
 
   <h2>4. Background removal</h2>
@@ -87,32 +88,57 @@
     no access to your iCloud data and cannot see it.
   </p>
 
-  <h2>6. No network use, no third parties</h2>
+  <h2>6. Apple Watch (optional)</h2>
   <p>
-    The app makes no network requests and contains no third-party SDKs, analytics tools,
-    advertising, or trackers of any kind.
+    If you set up a watch complication, the app sends the finished complication image to your
+    own paired Apple Watch using Apple's WatchConnectivity framework. This is a direct
+    device-to-device transfer between two devices you own, over Bluetooth or your local
+    Wi-Fi. It does not travel over the internet, and it does not pass through any server of
+    ours. Images the app no longer holds are deleted from the watch on the next sync.
   </p>
 
-  <h2>7. Children's privacy</h2>
+  <h2>7. Sharing a widget (optional)</h2>
+  <p>
+    You can export a widget as a <code>.photowidget</code> file, which contains the photos in
+    it. That file goes wherever <em>you</em> send it using the standard iOS share sheet —
+    AirDrop, Messages, or anywhere else you pick. The app never sends it anywhere on its own.
+  </p>
+
+  <h2>8. Local backups and the Files app</h2>
+  <p>
+    Backups you save to your device appear in the Files app under Photo Widget Offline, so you
+    can move or delete them yourself. They stay on your device unless you move them.
+  </p>
+
+  <h2>9. No servers, no third parties</h2>
+  <p>
+    The app has no backend. It sends nothing to the developer, contains no third-party SDKs,
+    and includes no analytics, advertising, or trackers of any kind. The only data that ever
+    leaves your device is what sections 5, 6 and 7 describe — all of it to your own iCloud,
+    your own watch, or a destination you personally chose.
+  </p>
+
+  <h2>10. Children's privacy</h2>
   <p>
     Because the app collects no data from anyone, it collects no data from children. It is safe
     for users of all ages in this respect.
   </p>
 
-  <h2>8. Data retention and deletion</h2>
+  <h2>11. Data retention and deletion</h2>
   <p>
     All app data lives on your device. Deleting a widget removes its photos and generated
     images; deleting the app removes everything it stored locally. Any iCloud backup is removed
-    through your own iCloud storage settings.
+    through your own iCloud storage settings, and images already sent to your watch are removed
+    when you uninstall the watch app.
   </p>
 
-  <h2>9. Changes to this policy</h2>
+  <h2>12. Changes to this policy</h2>
   <p>
     If this policy ever changes, the updated version will be posted on this page with a new
     effective date.
   </p>
 
-  <h2>10. Contact</h2>
+  <h2>13. Contact</h2>
   <p>
     Questions about this policy? Email <a href="mailto:m.9mazzone@gmail.com">m.9mazzone@gmail.com</a>.
   </p>
